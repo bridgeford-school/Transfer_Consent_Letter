@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic Assessment and Transfer Consent Letter | Bridgeford School</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="branchScreen" class="branch-screen">
+  <div class="hero">
+    <div class="hero-inner">
+      <img src="logo.png" alt="Bridgeford School logo" class="hero-logo">
+      <h1>Student Transfer Consent Letter</h1>
+      <p>Bridgeford School, Tupudana, Ranchi</p>
+    </div>
+  </div>
+  <div class="choose">
+    <h2>Select your branch</h2>
+    <p class="choose-sub">Choose the branch the student is moving from. The letter will be filled in for that branch.</p>
+    <div class="cards">
+      <button type="button" class="branch-card c-green" data-branch-id="karamtoli">
+        <span class="card-title">Bridgeford School Primary Wing</span>
+        <span class="card-place">Karamtoli Branch</span>
+        <span class="card-go">Select this branch</span>
+      </button>
+      <button type="button" class="branch-card c-orange" data-branch-id="florets">
+        <span class="card-title">Bridgeford Florets School</span>
+        <span class="card-place">Upper Bazar</span>
+        <span class="card-go">Select this branch</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<main class="page" id="formScreen" hidden>
+  <div class="branch-bar">
+    <span>Branch: <strong id="branchLabel"></strong></span>
+    <button type="button" id="changeBranch" class="link-btn">Change branch</button>
+  </div>
+  <form id="letterForm" class="letter" autocomplete="off" novalidate>
+    <div id="letterBody">
+
+      <header class="letterhead">
+        <img src="logo.png" alt="Bridgeford School logo" class="logo">
+        <div class="school">
+          <h1>BRIDGEFORD SCHOOL</h1>
+          <p class="place">TUPUDANA, RANCHI</p>
+          <p class="affil">Co-Ed, Pre-Nursery to Std. XII | CBSE Affiliation No. 3430177</p>
+          <p class="motto">Striving for Excellence Since 2001</p>
+        </div>
+      </header>
+      <div class="rule"></div>
+
+      <h2 class="doc-title">ACADEMIC ASSESSMENT AND TRANSFER CONSENT LETTER</h2>
+
+      <div class="to-row">
+        <div class="to">
+          <strong>To,</strong><br>
+          The Principal<br>
+          Bridgeford School, Tupudana Branch<br>
+          Ranchi
+        </div>
+        <label class="inline-field date-top"><strong>Date:</strong>
+          <input type="date" name="letterDate" id="letterDate" required aria-label="Date">
+        </label>
+      </div>
+
+      <p class="subject"><strong>Subject: Academic Report and Consent for Student Transfer</strong></p>
+
+      <p>Dear Sir/Madam,</p>
+
+      <p class="para">
+        This is to certify that Master/Miss
+        <input type="text" name="studentName" class="line w-lg" required aria-label="Student name" placeholder="Student full name">,
+        presently studying in Class
+        <input type="text" name="currentClass" class="line w-sm" required aria-label="Class" maxlength="10">,
+        Section
+        <input type="text" name="section" class="line w-sm" required aria-label="Section" maxlength="10">
+        at <span class="branch-text" data-branch="full"></span>, has been assessed on the basis of his/her academic performance.
+      </p>
+
+      <h3>Overall Academic Performance: <small>(Please tick one)</small></h3>
+      <div class="ticks" role="radiogroup" aria-label="Overall academic performance">
+        <label class="tick"><input type="radio" name="performance" value="Very Good" required> Very Good</label>
+        <label class="tick"><input type="radio" name="performance" value="Good"> Good</label>
+        <label class="tick"><input type="radio" name="performance" value="Average"> Average</label>
+        <label class="tick"><input type="radio" name="performance" value="Below Average"> Below Average</label>
+        <label class="tick"><input type="radio" name="performance" value="Needs Additional Academic Support"> Needs Additional Academic Support</label>
+      </div>
+
+      <h3>Remarks (if any):</h3>
+      <textarea name="remarks" id="remarks" class="remarks" rows="3" maxlength="500" aria-label="Remarks"></textarea>
+
+      <p class="para"><strong class="green">Fee Clearance:</strong> All school fees have been cleared, and there are no outstanding dues against the student.</p>
+
+      <p class="para">
+        <strong class="green">Recommendation:</strong> The student is recommended for admission to Class
+        <input type="text" name="recommendedClass" class="line w-sm" required aria-label="Recommended class" maxlength="10">
+        at Bridgeford School, Tupudana Branch, for the academic session
+        <input type="text" name="session" class="line w-md" required aria-label="Academic session" placeholder="e.g. 2027-28" maxlength="15">.
+      </p>
+
+      <h3>Consent:</h3>
+      <div class="consents">
+        <label class="tick"><input type="checkbox" name="consent1" value="Yes" required> The student may be transferred directly from <span class="branch-text" data-branch="short"></span> to Tupudana Branch.</label>
+        <label class="tick"><input type="checkbox" name="consent2" value="Yes" required> No admission charges shall be levied on students transferring from <span class="branch-text" data-branch="short"></span>.</label>
+        <label class="tick"><input type="checkbox" name="consent3" value="Yes" required> The transfer shall be processed as per the applicable school rules and regulations.</label>
+      </div>
+
+      <p class="para">I hereby confirm that the above information is correct and give my consent for the student's transfer to Bridgeford School, Tupudana Branch.</p>
+
+      <p class="yf">Yours faithfully,</p>
+
+      <div class="sign">
+        <label class="inline-field"><strong>Name of Branch Head:</strong>
+          <input type="text" name="branchHead" class="line w-xl" required aria-label="Name of branch head">
+        </label>
+        <label class="inline-field"><strong>Date:</strong>
+          <input type="date" name="signDate" id="signDate" required aria-label="Signing date">
+        </label>
+      </div>
+
+      <footer class="letter-foot">
+        <span>Bridgeford School, Tupudana, Ranchi</span>
+        <span>Page 1 of 1</span>
+      </footer>
+    </div>
+
+    <div id="formError" class="notice error" role="alert" hidden></div>
+
+    <div class="actions" id="submitRow">
+      <button type="submit" id="submitBtn" class="btn primary">Submit</button>
+      <button type="reset" class="btn ghost">Clear form</button>
+    </div>
+
+    <div id="successBox" class="notice success" role="status" hidden>
+      <p><strong>Submitted.</strong> Your response has been recorded. Reference no. <span id="refNo"></span></p>
+      <div class="actions">
+        <button type="button" id="pdfBtn" class="btn primary">Download PDF</button>
+        <button type="button" id="newBtn" class="btn ghost">Fill another letter</button>
+      </div>
+    </div>
+  </form>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
