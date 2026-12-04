@@ -5,31 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Academic Assessment and Transfer Consent Letter | Bridgeford School</title>
 <link rel="icon" href="logo.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
-<section id="branchScreen" class="branch-screen">
-  <div class="hero">
-    <div class="hero-inner">
-      <img src="logo.png" alt="Bridgeford School logo" class="hero-logo">
-      <h1>Student Transfer Consent Letter</h1>
-      <p>Bridgeford School, Tupudana, Ranchi</p>
-    </div>
-  </div>
-  <div class="choose">
-    <h2>Select your branch</h2>
-    <p class="choose-sub">Choose the branch the student is moving from. The letter will be filled in for that branch.</p>
+<section id="branchScreen" class="bs">
+  <div class="bs-wrap">
+    <img src="logo.png" alt="Bridgeford School logo" class="bs-logo">
+    <h1>Student Transfer Consent Letter</h1>
+    <p class="bs-sub">Bridgeford School, Tupudana, Ranchi</p>
+
+    <h2>Which branch is the student moving from?</h2>
     <div class="cards">
-      <button type="button" class="branch-card c-green" data-branch-id="karamtoli">
-        <span class="card-title">Bridgeford School Primary Wing</span>
-        <span class="card-place">Karamtoli Branch</span>
-        <span class="card-go">Select this branch</span>
+      <button type="button" class="branch-card c-orange" data-branch-id="karamtoli">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 1.5 8.5 12 14l8.5-4.45V16H22V8.5L12 3z"/><path d="M5.5 13v4c0 1.7 2.9 3 6.5 3s6.5-1.3 6.5-3v-4L12 16.2 5.5 13z"/></svg></span>
+        <span class="card-text">
+          <span class="card-title">Bridgeford School Primary Wing</span>
+          <span class="card-place">Karamtoli Branch</span>
+        </span>
+        <span class="chev" aria-hidden="true"></span>
       </button>
-      <button type="button" class="branch-card c-orange" data-branch-id="florets">
-        <span class="card-title">Bridgeford Florets School</span>
-        <span class="card-place">Upper Bazar</span>
-        <span class="card-go">Select this branch</span>
+      <button type="button" class="branch-card c-red" data-branch-id="florets">
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 1.5 8.5 12 14l8.5-4.45V16H22V8.5L12 3z"/><path d="M5.5 13v4c0 1.7 2.9 3 6.5 3s6.5-1.3 6.5-3v-4L12 16.2 5.5 13z"/></svg></span>
+        <span class="card-text">
+          <span class="card-title">Bridgeford Florets School</span>
+          <span class="card-place">Upper Bazar</span>
+        </span>
+        <span class="chev" aria-hidden="true"></span>
       </button>
     </div>
   </div>
@@ -146,7 +148,7 @@
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-<script src="script.js"></script>
-  <script src="pdf.js"></script>
+<script src="script.js?v=4"></script>
+<script src="pdf.js?v=4"></script>
 </body>
 </html>
