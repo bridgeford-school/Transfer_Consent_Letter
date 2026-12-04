@@ -202,11 +202,11 @@ document.getElementById("pdfBtn").addEventListener("click", async () => {
   ref.textContent = "Reference no. " + lastSubmission.refNo;
   clone.appendChild(ref);
 
+  // keep the sheet detached: html2pdf makes its own hidden copy to render
   const sheet = document.createElement("div");
   sheet.className = "pdf-sheet";
-  sheet.style.cssText = "position:fixed;top:0;left:0;z-index:-1;";
   sheet.appendChild(clone);
-  document.body.appendChild(sheet);
+  window.scrollTo(0, 0);
 
   try {
     await document.fonts.ready;
@@ -225,7 +225,6 @@ document.getElementById("pdfBtn").addEventListener("click", async () => {
   } catch (err) {
     alert("Could not create the PDF. Please try again.");
   } finally {
-    sheet.remove();
     btn.disabled = false;
     btn.textContent = "Download PDF";
   }
