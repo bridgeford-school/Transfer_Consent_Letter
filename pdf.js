@@ -170,7 +170,9 @@
       "The transfer shall be processed as per the applicable school rules and regulations.",
     ];
     const flags = [d.consent1, d.consent2, d.consent3];
+    const skip = branch.hideConsent2 ? 1 : -1; // Florets: no "admission charges" line
     consents.forEach((txt, i) => {
+      if (i === skip) return;
       font("normal", 10);
       const parts = doc.splitTextToSize(txt, W - 7);
       box(L, y, flags[i] === "Yes");
@@ -216,7 +218,7 @@
       const { jsPDF } = window.jspdf;
       const doc = new jsPDF({ unit: "mm", format: "a4" });
       const logo = await loadLogo();
-      const branch = BRANCHES[currentBranch] || BRANCHES.karamtoli;
+      const branch = Object.assign({}, BRANCHES[currentBranch] || BRANCHES.karamtoli, { hideConsent2: currentBranch === "florets" });
       buildPdf(doc, lastSubmission, branch, logo);
       const safe = lastSubmission.studentName.replace(/[^\w]+/g, "_");
       doc.save("Transfer_Consent_" + safe + ".pdf");
