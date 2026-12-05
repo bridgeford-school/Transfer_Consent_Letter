@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Academic Assessment and Transfer Consent Letter | Bridgeford School</title>
 <link rel="icon" href="logo.png">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -21,7 +21,7 @@
         <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 1.5 8.5 12 14l8.5-4.45V16H22V8.5L12 3z"/><path d="M5.5 13v4c0 1.7 2.9 3 6.5 3s6.5-1.3 6.5-3v-4L12 16.2 5.5 13z"/></svg></span>
         <span class="card-text">
           <span class="card-title">Bridgeford School Primary Wing</span>
-          <span class="card-place">Karamtoli</span>
+          <span class="card-place">Karamtoli Branch</span>
         </span>
         <span class="chev" aria-hidden="true"></span>
       </button>
@@ -42,6 +42,17 @@
     <span>Branch: <strong id="branchLabel"></strong></span>
     <button type="button" id="changeBranch" class="link-btn">Change branch</button>
   </div>
+  <details id="rulesBox" class="rules" hidden>
+    <summary>Transfer rules for Bridgeford School Primary Wing, Karamtoli</summary>
+    <ul>
+      <li>Direct admission in Std. VI at Bridgeford School, Tupudana, for students of Std. 5.</li>
+      <li>No admission charges for the transfer to Tupudana Branch in Std. VI.</li>
+      <li>All Karamtoli students are placed together in one section at the new location.</li>
+      <li>Multiple school buses are available for families concerned about distance.</li>
+      <li>Curriculum, management and competitive environment remain consistent.</li>
+      <li>Parents apply to the Headmistress through the class teacher, Karamtoli Branch.</li>
+    </ul>
+  </details>
   <form id="letterForm" class="letter" autocomplete="off" novalidate>
     <div id="letterBody">
 
@@ -107,9 +118,9 @@
 
       <h3>Consent:</h3>
       <div class="consents">
-        <label class="tick"><input type="checkbox" name="consent1" value="Yes" required> The student may be transferred directly from <span class="branch-text" data-branch="short"></span> to Tupudana Branch.</label>
-        <label class="tick"><input type="checkbox" name="consent2" value="Yes" required> No admission charges shall be levied on students transferring from <span class="branch-text" data-branch="short"></span>.</label>
-        <label class="tick"><input type="checkbox" name="consent3" value="Yes" required> The transfer shall be processed as per the applicable school rules and regulations.</label>
+        <label class="tick"><input type="checkbox" name="consent1" value="Yes" required><span class="tick-text">The student may be transferred directly from <span class="branch-text" data-branch="short"></span> to Tupudana Branch.</span></label>
+        <label class="tick"><input type="checkbox" name="consent2" value="Yes" required><span class="tick-text">No admission charges shall be levied on students transferring from <span class="branch-text" data-branch="short"></span>.</span></label>
+        <label class="tick"><input type="checkbox" name="consent3" value="Yes" required><span class="tick-text">The transfer shall be processed as per the applicable school rules and regulations.</span></label>
       </div>
 
       <p class="para">I hereby confirm that the above information is correct and give my consent for the student's transfer to Bridgeford School, Tupudana Branch.</p>
@@ -148,7 +159,8 @@
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-<script src="script.js?v=4"></script>
-<script src="pdf.js?v=4"></script>
+<script src="script.js?v=5"></script>
+<script src="pdf.js?v=5"></script>
+<script src="branch.js?v=5"></script>
 </body>
 </html>
