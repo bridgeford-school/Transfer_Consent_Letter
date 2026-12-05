@@ -13,7 +13,7 @@ let lastSubmission = null;
 
 /* ---------- branches ---------- */
 const BRANCHES = {
-  karamtoli: { name: "Bridgeford School Primary Wing, Karamtoli Branch", full: "Bridgeford School Primary Wing, Karamtoli Branch", short: "Primary Wing, Karamtoli Branch" },
+  karamtoli: { name: "Bridgeford School Primary Wing, Karamtoli", full: "Bridgeford School Primary Wing, Karamtoli", short: "Primary Wing, Karamtoli " },
   florets:   { name: "Bridgeford Florets School, Upper Bazar",           full: "Bridgeford Florets School, Upper Bazar",           short: "Florets School, Upper Bazar" },
 };
 const branchScreen = document.getElementById("branchScreen");
